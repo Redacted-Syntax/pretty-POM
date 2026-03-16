@@ -1,0 +1,313 @@
+@import url("https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap");
+
+:root {
+    /*Primary Colors */
+    --primary-light: #d6e6df;
+    --primary-dark: #202122;
+    --primary-color: #f8c5a2;
+    --primary-bg: rgb(162, 165, 219, 0.4);
+    --primary-tea: rgba(40, 91, 72, 0.5);
+    /* Secondary Colors */
+    --secondary-light: #c09fb9;
+    --secondary-dark: #3c271f;
+    --secondary-color: #4f5181;
+    --secondary-bg: rgba(169, 91, 96, 0.4);
+    --alt-color: rgba(52, 30, 47, 0.4);
+    --alt-pink: rgb(217, 155, 178);
+    --alt-purple: rgb(221, 187, 255);
+
+    /* font fancy stuff */
+    --shadow: -19pt -33pt 4pt #7e3431,
+        --silk: "Silkscreen", sans-serif;
+    --Pixel: "Pixelify Sans", sans-serif;
+    --cursive: "Playwrite IN Guides", cursive;
+    --reddit: "Reddit Sans", sans-serif;
+}
+
+.wrapper {
+    background-color: var(--primary-bg);
+}
+
+header {
+    border-radius: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 1rem;
+}
+
+/* Nav Bar Stuff */
+nav ul {
+    list-style-type: none;
+    padding: 1rem;
+    margin: 0;
+    /*  flex layout for navbar  */
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+nav a {
+    display: block;
+    color: var(--primary-dark);
+    text-decoration: none;
+}
+
+nav a:hover {
+    background-color: rgb(162, 165, 219, 0.6);
+    border-radius: 10px;
+    margin: 10px;
+    color: var(--primary-color);
+}
+
+nav {
+    background-color: rgb(243, 160, 169, .3);
+    border-radius: 24px;
+    gap: 1px;
+}
+
+/* Basic format stuff */
+html {
+    box-sizing: border-box;
+}
+
+*,
+*:before,
+*:after {
+    font-size: 1rem;
+    box-sizing: inherit;
+    color: var(--secondary-dark);
+    overflow: scroll;
+}
+
+/* Specific Changes */
+body {
+    font-family: "Silkscreen", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: var(--secondary-dark);
+    background-color: var(--secondary-color);
+    border: 2.3px solid var(--alt-pink);
+    border-radius: 45px;
+    margin: 2.2rem;
+    padding: 1rem;
+}
+
+p {
+    break-after: right;
+}
+
+img {
+    justify-items: left;
+    max-width: 100%;
+    border-radius: 35px;
+    display: inline-block;
+}
+
+.card {
+    background-color: var(--primary-bg);
+    border: 1px solid var(--primary-tea);
+    border-radius: 15px;
+    padding: 1.4rem .5rem;
+    margin-left: .4em;
+    padding-right: 2rem;
+    width: 100%;
+    display: block;
+    column-count: 2;
+}
+
+.button {
+    background-color: var(--secondary-light);
+    padding: 0.5rem;
+    border-radius: 5px;
+    color: var(--secondary-dark);
+    text-decoration: none;
+    font-size: 0.8rem;
+}
+
+.button:hover {
+    background-color: var(--primary-color);
+}
+
+.wrapper:hover {
+    background-color: var(--alt-pink);
+    text-shadow: var(--shadow);
+}
+
+/* stuff via other code pen */
+a {
+    color: #341e2f;
+    text-decoration: none;
+}
+
+a:hover {
+    background-color: rgba(52, 30, 47, 0.4);
+    color: rgba(40, 179, 213, 0.8);
+}
+
+ul,
+ol {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+ol li::before {
+    margin: 0;
+    padding: 0;
+    content: "🎀🎶🎀";
+}
+
+.feedback ul li::before {
+    scale: 50%;
+    content: "☑️";
+    padding-right: 1rem;
+}
+
+footer {
+    background-color: var(--primary-tea);
+
+}
+
+/* Responsiveness  */
+@media (max-width: 549px) {
+    .playlist {
+        width: 100%;
+        float: left;
+    }
+
+    header {
+        text-align: right;
+        flex-shrink: 2;
+    }
+
+    .wrapper {
+        padding: 20px;
+        display: block;
+        text-align: left;
+        font-size: .8rem;
+        column-gap: 10px;
+        width: auto-flow;
+
+    }
+
+    .feedback {
+        column-count: 1;
+        align-items: center;
+    }
+
+    h5,
+    h4 {
+        position: relative;
+        text-align: center;
+        font-size: 1rem;
+        padding: 0;
+        margin-top: 0;
+    }
+}
+
+@media (min-width: 550px) {
+    header {
+        flex-grow: 1;
+    }
+
+    main {
+        display: grid;
+        gap: 1rem;
+    }
+
+    .feature {
+        position: relative;
+        grid-column: 1 / span 2;
+    }
+
+    .feature-foot {
+        display: inline-grid;
+        width: auto;
+        ;
+    }
+
+    footer {
+        column-count: 4;
+        text-align: right;
+        display: grid;
+        grid-auto-columns: 1fr 1fr;
+        font-size: auto;
+        padding-right: 2rem;
+        flex-grow: 2;
+        border-radius: 40px;
+    }
+
+    .title-foot {
+        text-align: center;
+        text-justify: space-around;
+    }
+
+    address {
+        position: relative;
+        word-wrap: auto;
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+@media (min-width: 850px) {
+    h1 {
+        font-size: 2rem;
+        text-align: center;
+        flex-grow: 2;
+        font-weight: 800;
+
+    }
+
+    nav {
+        font-size: 1.4rem;
+        font-weight: 500;
+    }
+
+    .feature {
+        grid-column: 1 / span 3;
+
+    }
+
+    footer {
+        background-color: var(--primary-tea);
+        column-count: 2;
+        padding: 0;
+        margin: 0;
+        width: 50%;
+        justify-self: center;
+
+    }
+
+    footer img {
+        position: center;
+        height: 5;
+        width: auto;
+        margin-right: -20px;
+    }
+
+    .contact-me {
+        color: var(--alt-color);
+        gap: 10px;
+        display: block;
+        text-align: center;
+    }
+
+    .card .title {
+        min-width: 60%;
+        max-width: 85%;
+    }
+
+    .feature li {
+        display: flex;
+        height: 180;
+        line-height: 45px;
+        overflow: auto;
+        overflow-y: visible;
+        width: 200px;
+        margin-right: 10px;
+        grid: 2 / span 2;
+
+    }
+}
