@@ -5,7 +5,7 @@
     --primary-light: #d6e6df;
     --primary-dark: #202122;
     --primary-color: #f8c5a2;
-    --primary-bg: #a2a5db66;
+    --primary-bg: rgb(162, 165, 219, 0.4);
     --primary-tea: rgba(40, 91, 72, 0.5);
     /* Secondary Colors */
     --secondary-light: #c09fb9;
@@ -17,8 +17,8 @@
     --alt-purple: rgb(221, 187, 255);
 
     /* font fancy stuff */
-    --shadow: -19pt -33pt 4pt #7e3431,
-        --silk: "Silkscreen", sans-serif;
+    --shadow: -19pt -33pt 4pt #7e3431;
+    --silk: "Silkscreen", sans-serif;
     --Pixel: "Pixelify Sans", sans-serif;
     --cursive: "Playwrite IN Guides", cursive;
     --reddit: "Reddit Sans", sans-serif;
@@ -62,7 +62,7 @@ nav a:hover {
 }
 
 nav {
-    background-color: rgb(243, 160, 169, .3);
+    background-color: rgb(243, 160, 169, 0.3);
     border-radius: 24px;
     gap: 1px;
 }
@@ -78,7 +78,6 @@ html {
     font-size: 1rem;
     box-sizing: inherit;
     color: var(--secondary-dark);
-    overflow: scroll;
 }
 
 /* Specific Changes */
@@ -94,8 +93,8 @@ body {
     padding: 1rem;
 }
 
-p {
-    break-after: right;
+h2 {
+    padding-bottom: 20px;
 }
 
 img {
@@ -109,8 +108,8 @@ img {
     background-color: var(--primary-bg);
     border: 1px solid var(--primary-tea);
     border-radius: 15px;
-    padding: 1.4rem .5rem;
-    margin-left: .4em;
+    padding: 1.4rem 0.5rem;
+    margin-left: 0.4em;
     padding-right: 2rem;
     width: 100%;
     display: block;
@@ -167,7 +166,6 @@ ol li::before {
 
 footer {
     background-color: var(--primary-tea);
-
 }
 
 /* Responsiveness  */
@@ -186,10 +184,9 @@ footer {
         padding: 20px;
         display: block;
         text-align: left;
-        font-size: .8rem;
+        font-size: 0.8rem;
         column-gap: 10px;
-        width: auto-flow;
-
+        width: auto;
     }
 
     .feedback {
@@ -208,6 +205,11 @@ footer {
 }
 
 @media (min-width: 550px) {
+    h2 {
+        padding-bottom: 50px;
+        margin-bottom: 3rem;
+    }
+
     header {
         flex-grow: 1;
     }
@@ -225,7 +227,6 @@ footer {
     .feature-foot {
         display: inline-grid;
         width: auto;
-        ;
     }
 
     footer {
@@ -233,7 +234,7 @@ footer {
         text-align: right;
         display: grid;
         grid-auto-columns: 1fr 1fr;
-        font-size: auto;
+        font-size: 1rem;
         padding-right: 2rem;
         flex-grow: 2;
         border-radius: 40px;
@@ -241,12 +242,11 @@ footer {
 
     .title-foot {
         text-align: center;
-        text-justify: space-around;
     }
 
     address {
         position: relative;
-        word-wrap: auto;
+        word-wrap: normal;
         grid-template-columns: 1fr 1fr 1fr;
     }
 }
@@ -257,7 +257,6 @@ footer {
         text-align: center;
         flex-grow: 2;
         font-weight: 800;
-
     }
 
     nav {
@@ -267,7 +266,6 @@ footer {
 
     .feature {
         grid-column: 1 / span 3;
-
     }
 
     footer {
@@ -277,12 +275,10 @@ footer {
         margin: 0;
         width: 50%;
         justify-self: center;
-
     }
 
     footer img {
-        position: center;
-        height: 5;
+        height: 5rem;
         width: auto;
         margin-right: -20px;
     }
@@ -301,13 +297,12 @@ footer {
 
     .feature li {
         display: flex;
-        height: 180;
+        height: 180px;
         line-height: 45px;
         overflow: auto;
         overflow-y: visible;
         width: 200px;
         margin-right: 10px;
-        grid: 2 / span 2;
-
+        grid-column: 2 / span 2;
     }
 }
